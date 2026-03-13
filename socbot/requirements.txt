@@ -1,0 +1,4 @@
+flask
+flask-cors
+elasticsearch==8.13.0
+groq
